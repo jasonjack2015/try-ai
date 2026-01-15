@@ -1,0 +1,46 @@
+# AI API SDK
+openai>=1.12.0
+anthropic>=0.18.0
+
+# LangChain Framework
+langchain>=0.1.0
+langchain-community>=0.0.20
+langchain-openai>=0.0.5
+
+# Vector Database
+chromadb>=0.4.22
+
+# Document Processing
+pypdf>=4.0.0
+beautifulsoup4>=4.12.0
+python-docx>=1.1.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Configuration Management
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+
+# HTTP Requests
+requests>=2.31.0
+httpx>=0.26.0
+
+# Token Counting
+tiktoken>=0.5.2
+
+# Retry and Error Handling
+tenacity>=8.2.0
+
+# Jupyter for Interactive Development
+jupyter>=1.0.0
+ipykernel>=6.28.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
+
+# Code Quality
+flake8>=6.0.0
+black>=24.0.0
