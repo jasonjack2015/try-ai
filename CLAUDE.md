@@ -47,7 +47,7 @@ venv\Scripts\activate     # Windows
 pip install -r requirements.txt
 
 # 设置环境变量
-cp .env.example .env
+cp .env .env
 # 编辑 .env 并添加你的 API 密钥
 ```
 
